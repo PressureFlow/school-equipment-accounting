@@ -1,0 +1,69 @@
+<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Background="{StaticResource AppBackgroundBrush}"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Title="Главное меню"
+        Height="430"
+        Width="380">
+
+    <Border Margin="18"
+            Padding="22"
+            Background="{StaticResource PanelBrush}"
+            BorderBrush="{StaticResource BorderBrushSoft}"
+            BorderThickness="1"
+            CornerRadius="8">
+
+        <StackPanel>
+            <TextBlock Text="МОУ СОШ №1"
+                       HorizontalAlignment="Center"
+                       FontSize="22"
+                       FontWeight="SemiBold"/>
+
+            <TextBlock Text="Система учета оборудования"
+                       HorizontalAlignment="Center"
+                       Foreground="{StaticResource MutedTextBrush}"
+                       Margin="0,0,0,8"/>
+
+            <TextBlock x:Name="lblUser"
+                       HorizontalAlignment="Center"
+                       Foreground="{StaticResource MutedTextBrush}"
+                       TextWrapping="Wrap"
+                       TextAlignment="Center"
+                       Margin="0,0,0,16"/>
+
+            <Button x:Name="btnEquipment"
+                    Content="Оборудование"
+                    Style="{StaticResource YellowButton}"
+                    Margin="0,0,0,8"
+                    Click="Button_Click_1"/>
+
+            <Button x:Name="btnRequests"
+                    Content="Заявки"
+                    Style="{StaticResource YellowButton}"
+                    Margin="0,0,0,8"
+                    Click="Button_Click_2"/>
+
+            <Button x:Name="btnUsers"
+                    Content="Пользователи"
+                    Style="{StaticResource YellowButton}"
+                    Margin="0,0,0,8"
+                    Click="Button_Click_3"/>
+
+            <Button x:Name="btnReports"
+                    Content="Отчеты"
+                    Style="{StaticResource YellowButton}"
+                    Margin="0,0,0,8"
+                    Click="Button_Click_4"/>
+
+            <Button Content="Выход"
+                    Style="{StaticResource YellowButton}"
+                    Click="Button_Click_5"/>
+        </StackPanel>
+    </Border>
+</Window>

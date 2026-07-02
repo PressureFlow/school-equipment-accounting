@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0418\u043B\u044C\u044F\\source\\repos\\WpfApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80824DC4-5A4E-4914-92B3-8E1662A7FA17}|WpfApp2\\WpfApp2.csproj|c:\\users\\\u0438\u043B\u044C\u044F\\source\\repos\\wpfapp2\\wpfapp2\\forms\\loginform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80824DC4-5A4E-4914-92B3-8E1662A7FA17}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\forms\\loginform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80824DC4-5A4E-4914-92B3-8E1662A7FA17}|WpfApp2\\WpfApp2.csproj|C:\\Users\\\u0418\u043B\u044C\u044F\\source\\repos\\WpfApp2\\wpfapp2\\forms\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80824DC4-5A4E-4914-92B3-8E1662A7FA17}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\forms\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043B\u044C\u044F\\source\\repos\\WpfApp2\\WpfApp2\\Forms\\LoginForm.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Forms\\LoginForm.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043B\u044C\u044F\\source\\repos\\WpfApp2\\WpfApp2\\Forms\\LoginForm.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\Forms\\LoginForm.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:23:52.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043B\u044C\u044F\\source\\repos\\WpfApp2\\WpfApp2\\Forms\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Forms\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043B\u044C\u044F\\source\\repos\\WpfApp2\\WpfApp2\\Forms\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\Forms\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T20:50:18.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

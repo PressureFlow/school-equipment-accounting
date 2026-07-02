@@ -1,0 +1,66 @@
+﻿<Window x:Class="WpfApp2.Forms.AddEquipmentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление оборудования"
+        Height="650"
+        Width="450"
+        Background="{StaticResource AppBackgroundBrush}"
+        WindowStartupLocation="CenterScreen">
+
+    <ScrollViewer>
+
+        <StackPanel Margin="20">
+
+            <TextBlock Text="Инвентарный номер"/>
+            <TextBox x:Name="txtInventory"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Название"/>
+            <TextBox x:Name="txtName"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Тип"/>
+            <ComboBox x:Name="cbType"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Производитель"/>
+            <ComboBox x:Name="cbManufacturer"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Модель"/>
+            <TextBox x:Name="txtModel"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Серийный номер"/>
+            <TextBox x:Name="txtSerial"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Дата покупки"/>
+            <DatePicker x:Name="dpPurchase"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Гарантия"/>
+            <DatePicker x:Name="dpWarranty"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Кабинет"/>
+            <ComboBox x:Name="cbRoom"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Статус"/>
+            <ComboBox x:Name="cbStatus">
+                <ComboBoxItem>Работает</ComboBoxItem>
+                <ComboBoxItem>На ремонте</ComboBoxItem>
+                <ComboBoxItem>Не используется</ComboBoxItem>
+                <ComboBoxItem>Списано</ComboBoxItem>
+            </ComboBox>
+
+            <TextBlock Margin="0,10,0,0" Text="Примечание"/>
+            <TextBox x:Name="txtNotes"
+                     Height="70"
+                     AcceptsReturn="True"/>
+
+            <Button Margin="0,20,0,0"
+                    Height="35"
+                    Style="{StaticResource YellowButton}"
+                    Width="150"
+                    HorizontalAlignment="Center"
+                    Content="Сохранить"
+                    Click="Save_Click"/>
+
+        </StackPanel>
+
+    </ScrollViewer>
+
+</Window>
